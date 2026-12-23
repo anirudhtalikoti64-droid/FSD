@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Attendance Register</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap">
+</head>
+<body>
+<main>
+<header><h1>🎓 Attendance Register</h1><p>Mark your class in a few taps.</p></header>
+<div class="row"><label for="date">Date</label><input type="date" id="date"><button id="all">Mark all present</button><button id="undo">↩ Undo</button></div>
+<form id="add"><input id="name" placeholder="Student name" aria-label="Student name" maxlength="60" required><button>Add student</button></form>
+<p id="sum" aria-live="polite"></p>
+<progress id="meter" max="100" value="0" aria-label="Class attendance"></progress>
+<p id="percent"></p>
+<input id="search" type="search" placeholder="🔍 Search students" aria-label="Search students">
+<div class="row"><button data-filter="All" aria-pressed="true">All</button><button data-filter="Present" aria-pressed="false">Present</button><button data-filter="Late" aria-pressed="false">Late</button><button data-filter="Absent" aria-pressed="false">Absent</button><button data-filter="Unmarked" aria-pressed="false">Not marked</button></div>
+<ul id="list"></ul>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
